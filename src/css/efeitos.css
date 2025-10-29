@@ -1,0 +1,76 @@
+/* pseudo-classes usadas */
+
+/* Hover nos botões do formulário */
+.btn:hover {
+  background-color: #a0522d; /* castanho vinho */
+  color: white;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Focus nos inputs e textarea */
+input:focus,
+textarea:focus {
+  border: 2px solid #8b0000;
+  outline: none;
+}
+
+/* Alterar cor das linhas da tabela alternadas */
+.tabela-produtos tbody tr:nth-child(odd) {
+  background-color: #fff0f5;
+}
+
+/* pseudo-elementos usados */
+
+/* Adicionar ícone antes dos títulos das seções */
+h2::before {
+  content: "🍷 ";
+}
+
+/* Adicionar ponto depois dos links do menu */
+.menu li a::after {
+  content: " •";
+  margin-left: 3px;
+  color: #8b0000;
+}
+
+/*animação simples*/
+
+/* Título principal entra de cima */
+@keyframes entradaSimples {
+  0% { opacity: 0; transform: translateY(-20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+.titulo h1,
+.logo h1 {
+  animation: entradaSimples 1s ease forwards;
+}
+
+/* transições*/
+
+/* Transição nos cards */
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Imagens da galeria e história */
+.img-galeria,
+.img-historia {
+  transition: transform 0.3s ease;
+}
+
+.img-galeria:hover,
+.img-historia:hover {
+  transform: translateY(-5px);
+}
+
+/* transformações */
+
+/* Botão enviar */
+.btn:hover {
+  transform: scale(1.05);
+}
